@@ -1,0 +1,83 @@
+Listed directory Song
+
+I'll now build the complete **BeatFlow** application. This is a large project so I'll create all three files with full production-quality code.
+
+Created index.html
+Created style.css
+
+Now let's create the JavaScript file:
+
+Created script.js
+
+All three files are created. Let me verify everything is in place and then open it in the browser:
+
+Listed directory Song
+
+All files are in place. Let me now open it in the browser to verify the UI:
+
+Browser task: "Preview BeatFlow App"
+
+The app loaded and verified successfully with **zero console errors**. Let me view the screenshots:
+
+Viewed beatflow_hero_1782533171386.png
+Viewed beatflow_playlist_1782533193446.png
+
+The app is running beautifully with **zero errors**. Here's a summary of everything that was built:
+
+---
+
+## ✅ BeatFlow — Production-Ready Music Streaming App
+
+Your three files are live at [c:\Users\maniv\OneDrive\Desktop\Song\](file:///c:/Users/maniv/OneDrive/Desktop/Song/):
+
+| File | Size | Description |
+|---|---|---|
+| [index.html](file:///c:/Users/maniv/OneDrive/Desktop/Song/index.html) | 23 KB | Semantic HTML5 structure |
+| [style.css](file:///c:/Users/maniv/OneDrive/Desktop/Song/style.css) | 41 KB | Full design system |
+| [script.js](file:///c:/Users/maniv/OneDrive/Desktop/Song/script.js) | 52 KB | Complete JS engine |
+
+---
+
+### 🎨 What's Built
+
+**Design System**
+- Full CSS custom property token system (dark + light theme)
+- Glassmorphism surfaces with `backdrop-filter: blur`
+- `#7C3AED → #A855F7 → #EC4899` neon gradient palette
+- Poppins + Inter typography from Google Fonts
+
+**All Requested Features**
+- ▶️ Play / Pause / Next / Previous / Auto-next / Shuffle / Repeat (None/All/One)
+- 🔊 Volume slider, Mute toggle, Playback Speed (0.5× → 2×)
+- ⏱️ Seek bar with buffered + thumb indicator
+- ❤️ Favorite / Like songs (persists in array)
+- 🔍 Search songs in real time
+- 🎭 Filter by: All / Liked / Recently Played + Genre tags
+- 📝 Lyrics panel with close button
+- 🌙 Sleep timer (15/30/45/60 min)
+- ⌨️ Keyboard shortcuts: Space, ←/→, ↑/↓, M, L, F
+- 🎵 Media Session API (lock screen controls)
+- 🔔 Toast notifications (success/info/warning/error)
+- ⏳ Loading screen with progress bar animation
+- 💀 Skeleton loader for playlist
+- 🃏 Mini player (appears on scroll, with prev/play/next)
+- 🔝 Back-to-top button
+- 🌗 Dark/Light theme toggle
+
+**Animations**
+- Vinyl disc rotation (spins when playing)
+- Animated equalizer bars (hero + playlist rows)
+- Floating music notes background
+- Album cover hover zoom + glow
+- Gradient background shifts per song
+- Ripple effect on clicks
+- Scroll reveal
+- Skeleton shimmer loader
+- Toast slide-in animations
+- Mini player slide-in
+
+**Accessibility & Responsive**
+- Full ARIA labels, roles, `aria-pressed`, `aria-live`
+- Focus-visible states
+- Semantic HTML5 (`nav`, `main`, `aside`, `section`, `footer`)
+- Responsive: Desktop → Tablet → Mobile → Landscape
